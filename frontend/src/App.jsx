@@ -15,7 +15,7 @@ import {
 } from 'recharts'
 import './App.css'
 
-const API_URL = 'http://localhost:5000/api/expenses'
+const API_URL = 'https://expense-tracker-backend-1s7n.onrender.com/api/expenses'
 
 const chartColors = [
   '#2563eb',
